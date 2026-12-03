@@ -396,12 +396,10 @@
                         <div class="tour-main">1 ноября 2026</div> 
                         <div class="tour-sub">Воскресенье · БК «Зоркий», Красногорск</div> 
                     </div> 
-                    <div class="tour-card tour-next"> 
-                        <span class="tour-flag">Ближайший</span> 
-                        <div class="tour-num">Соревнование №3</div> 
+                    <div class="tour-card tour-past"> 
+                        <div class="tour-top"><div class="tour-num">Соревнование №3</div><span class="tour-done">✓ Прошли</span></div> 
                         <div class="tour-main">29 ноября 2026</div> 
                         <div class="tour-sub">Воскресенье · БК «Зоркий», Красногорск</div> 
-                        <a class="tour-reg" data-scroll="registration" role="button" tabindex="0">Регистрация открыта →</a> 
                     </div> 
                     <div class="tour-card tour-soon"> 
                         <div class="tour-num">№4</div> 
@@ -485,7 +483,7 @@
                 <div class="form-step-content" id="step2"> 
                     <div class="form-title"><span class="step-number">2</span> Спортивная информация</div> 
                     <div class="form-row"> 
-                        <div class="form-group" style="grid-column: 1 / -1;"><label>Турнир <span class="required">*</span></label><select class="form-control" id="tournament"><option value="">Выберите турнир...</option><option value="" disabled>Соревнование №1 — 4 октября 2026 (прошёл)</option><option value="" disabled>Соревнование №2 — 1 ноября 2026 (прошёл)</option><option value="Соревнование №3 — 29 ноября 2026">Соревнование №3 — 29 ноября 2026</option><option value="" disabled>Соревнование №4 — дата уточняется</option><option value="" disabled>Соревнование №5 — дата уточняется</option><option value="" disabled>Соревнование №6 — дата уточняется</option><option value="" disabled>Соревнование №7 — дата уточняется</option><option value="" disabled>Соревнование №8 — дата уточняется</option><option value="" disabled>Соревнование №9 — дата уточняется</option><option value="" disabled>Соревнование №10 — дата уточняется</option><option value="" disabled>Соревнование №11 — дата уточняется</option></select><div class="field-hint">Регистрация открыта на соревнование №3 (29 ноября 2026). Соревнования №1 и №2 прошли, на остальные регистрация пока закрыта — даты уточняются</div></div> 
+                        <div class="form-group" style="grid-column: 1 / -1;"><label>Турнир <span class="required">*</span></label><select class="form-control" id="tournament"><option value="">Выберите турнир...</option><option value="" disabled>Соревнование №1 — 4 октября 2026 (прошёл)</option><option value="" disabled>Соревнование №2 — 1 ноября 2026 (прошёл)</option><option value="" disabled>Соревнование №3 — 29 ноября 2026 (прошёл)</option><option value="" disabled>Соревнование №4 — дата уточняется</option><option value="" disabled>Соревнование №5 — дата уточняется</option><option value="" disabled>Соревнование №6 — дата уточняется</option><option value="" disabled>Соревнование №7 — дата уточняется</option><option value="" disabled>Соревнование №8 — дата уточняется</option><option value="" disabled>Соревнование №9 — дата уточняется</option><option value="" disabled>Соревнование №10 — дата уточняется</option><option value="" disabled>Соревнование №11 — дата уточняется</option></select><div class="field-hint">Соревнования №1, №2 и №3 прошли, на остальные регистрация пока закрыта — даты уточняются</div></div> 
                         <div class="form-group"><label>Вес (кг) <span class="required">*</span></label><input type="number" class="form-control" id="currentWeight" placeholder="72"></div> 
                         <div class="form-group"><label>Разряд <span class="required">*</span></label><select class="form-control" id="rank"><option value="">Выберите...</option><option value="0">Без разряда</option><option value="3">3-й разряд</option><option value="2">2-й разряд</option><option value="1">1-й разряд</option><option value="cms">КМС</option></select></div> 
                         <div class="form-group"><label>Клуб <span class="required">*</span></label><input type="text" class="form-control" id="club" placeholder="СК «Боксёр»"></div> 
@@ -538,7 +536,7 @@
                     <div class="item-number">03</div> 
                     <div class="item-text">Соревнование №3</div> 
                 </div> 
-                <span class="stream-badge" style="background: rgba(244,162,97,0.15); color: var(--secondary)">Ожидается жеребьевка</span> 
+                <button type="button" class="btn btn-primary" style="padding:6px 16px; font-size:0.8rem;" onclick="document.getElementById('pairsModal3').classList.add('active');document.body.classList.add('modal-open')">Список пар</button> 
             </div> 
             <div class="custom-item"> 
                 <div class="item-title-block"> 
@@ -1180,6 +1178,376 @@
                             <td class="pair-red">Куракаев Ибрагим<span class="pair-club">Зоркий</span></td>
                             <td class="pair-vs">VS</td>
                             <td class="pair-blue">Эмимов Феруз<span class="pair-club">Левый хук</span></td>
+                        </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+ 
+<div class="modal-overlay" id="pairsModal3">
+    <div class="modal modal-wide">
+        <button class="modal-close" onclick="closeModal('pairsModal3')">✕</button>
+        <h3>Соревнование №3 — состав пар</h3>
+        <div class="pairs-table-wrap">
+            <table class="pairs-table">
+                <thead>
+                    <tr><th>№</th><th>Красный угол</th><th></th><th>Синий угол</th></tr>
+                </thead>
+                <tbody>
+                        <tr>
+                            <td class="pair-num">01</td>
+                            <td class="pair-red">Федорченко Тимур<span class="pair-club">КР Боксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Будницкий Арсений<span class="pair-club">Бибоксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">02</td>
+                            <td class="pair-red">Шагиев Михаил<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Кахно Марк<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">03</td>
+                            <td class="pair-red">Бессонов Степан<span class="pair-club">Звенигород</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Корнетов Арсений<span class="pair-club">Митино Бокс</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">04</td>
+                            <td class="pair-red">Гукасов Герман<span class="pair-club">Родина</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Сидоренко Кирилл<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">05</td>
+                            <td class="pair-red">Дерюжкин Макар<span class="pair-club">Звенигород</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Кодряну Иван<span class="pair-club">Репаблика</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">06</td>
+                            <td class="pair-red">Степанов Артём<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Власов Марк<span class="pair-club">ЦСКА</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">07</td>
+                            <td class="pair-red">Кравченко Макар<span class="pair-club">Ворлд Файтинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Шагиев Фёдор<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">08</td>
+                            <td class="pair-red">Махов Иван<span class="pair-club">Митино Бокс</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Норматов Абубакар<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">09</td>
+                            <td class="pair-red">Мосинцев Тимофей<span class="pair-club">Бибоксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Черкасов Андрей<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">10</td>
+                            <td class="pair-red">Солиев Шерзод<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Магамедов Тимур<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">11</td>
+                            <td class="pair-red">Василенко Капитон<span class="pair-club">Русич</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Шахов Артём<span class="pair-club">Кузница</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">12</td>
+                            <td class="pair-red">Богданов Кирилл<span class="pair-club">Бибоксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Акопян Максим<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">12.1</td>
+                            <td class="pair-red">Исланов Камиль<span class="pair-club">КР Боксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Емельянов Владимир<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">13</td>
+                            <td class="pair-red">Папонов Даниил<span class="pair-club">Митино Бокс</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Красиков Арсений<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">14</td>
+                            <td class="pair-red">Хрулев Кирилл<span class="pair-club">Снегири</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Каторгин Артём<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">15</td>
+                            <td class="pair-red">Файзалеев Камиль<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Байков Александр<span class="pair-club">Снегири</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">16</td>
+                            <td class="pair-red">Амиров Данис<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Филиппов Роман<span class="pair-club">К8</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">17</td>
+                            <td class="pair-red">Биринджан Григорий<span class="pair-club">К8</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Асрян Микаэль<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">18</td>
+                            <td class="pair-red">Ульрих Иван<span class="pair-club">Левый хук</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Караджян Тигран<span class="pair-club">К8</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">19</td>
+                            <td class="pair-red">Шарипов Мансур<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Гукасян Макар<span class="pair-club">Репаблика</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">20</td>
+                            <td class="pair-red">Садыков Ибрагим<span class="pair-club">Ворлд Файтинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Нелюбин Тимофей<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">21</td>
+                            <td class="pair-red">Рауфов Илья<span class="pair-club">К8</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Арстанов Адиль<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">22</td>
+                            <td class="pair-red">Иночкин Виктор<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Кубанигбеков Даурен<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">23</td>
+                            <td class="pair-red">Березовский Рудольф<span class="pair-club">Бибоксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Петухов Михаил<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">24</td>
+                            <td class="pair-red">Мерабишвили Давид<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Алорёроб Егор<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">25</td>
+                            <td class="pair-red">Цаллагов Ислам<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Петров Григорий<span class="pair-club">К8</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">26</td>
+                            <td class="pair-red">Чингизов Алихан<span class="pair-club">Бибоксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Маргосин Андрей<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">27</td>
+                            <td class="pair-red">Семчук Александр<span class="pair-club">Варяг Митино</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Мартиросян Тигран<span class="pair-club">Репаблика</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">28</td>
+                            <td class="pair-red">Белоусов Алексей<span class="pair-club">КР Боксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Арсулоев Рамазан<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">29</td>
+                            <td class="pair-red">Божнов Мирослав<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Вахрин Егор<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">30</td>
+                            <td class="pair-red">Мерабишвили Илья<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Гулев Тимофей<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">31</td>
+                            <td class="pair-red">Амиршоев Ибрагим<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Аббасов Эдишер<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">32</td>
+                            <td class="pair-red">Маков Глеб<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Ярохович Михаил<span class="pair-club">Варяг Митино</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">33</td>
+                            <td class="pair-red">Мкртычян Артём<span class="pair-club">Репаблика</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Мамедов Тамерлан<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">34</td>
+                            <td class="pair-red">Амиров Азамат<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Жамгарян Ашот<span class="pair-club">Кузница</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">35</td>
+                            <td class="pair-red">Дорджиев Олег<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Сысоев Николай<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">36</td>
+                            <td class="pair-red">Свидерский Дмитрий<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Холиков Ато<span class="pair-club">Левый хук</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">37</td>
+                            <td class="pair-red">Пасечник Иван<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Амирбеков Мусай<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">38</td>
+                            <td class="pair-red">Аманов Али<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Донченко Данила<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">39</td>
+                            <td class="pair-red">Акобян Меружан<span class="pair-club">Кузница</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Кузнецов Марк<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">40</td>
+                            <td class="pair-red">Сариев Магомет<span class="pair-club">Кузница</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Назарматов Рамазан<span class="pair-club">Левый хук</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">41</td>
+                            <td class="pair-red">Королев Степан<span class="pair-club">К8</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Намазов Сулейман<span class="pair-club">Варяг Митино</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">42</td>
+                            <td class="pair-red">Черепанов Глеб<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Сапрыкин Семён<span class="pair-club">К8</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">43</td>
+                            <td class="pair-red">Громыко Оскар<span class="pair-club">КР Боксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Новосельцев Сергей<span class="pair-club">Митино Бокс</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">44</td>
+                            <td class="pair-red">Мальсагов Ясин<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Домашевский Богдан<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">45</td>
+                            <td class="pair-red">Мурин Никита<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Кудухов Казбек<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">46</td>
+                            <td class="pair-red">Мкртычян Эрик<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Тапазов Валерий<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">47</td>
+                            <td class="pair-red">Катарош Артём<span class="pair-club">К8</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Дорджиев Адьян<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">48</td>
+                            <td class="pair-red">Ковалёв Макар<span class="pair-club">Бибоксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Холиков Яхъё<span class="pair-club">Левый хук</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">49</td>
+                            <td class="pair-red">Джаваров Юнус<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Аббасов Анри<span class="pair-club">КР Боксинг</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">50</td>
+                            <td class="pair-red">Асатурян Семён<span class="pair-club">Зоркий</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Оберемок Алексей<span class="pair-club">К8</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">51</td>
+                            <td class="pair-red">Портной Илья<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Нуралиев Муродбек<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">52</td>
+                            <td class="pair-red">Малашкевич Семён<span class="pair-club">КР Боксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Керимов Юсиф<span class="pair-club">Бастион</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">53</td>
+                            <td class="pair-red">Варданян Эрик<span class="pair-club">Бибоксинг</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Богданов Данила<span class="pair-club">Звенигород</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">54</td>
+                            <td class="pair-red">Труш Дмитрий<span class="pair-club">Звенигород</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Бабарыкин Марк<span class="pair-club">Варяг Митино</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">55</td>
+                            <td class="pair-red">Белоусов Кирилл<span class="pair-club">Левый хук</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Ширинов Артур<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">56</td>
+                            <td class="pair-red">Эшимов Феруз<span class="pair-club">Левый хук</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Айдынов Валех<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">57</td>
+                            <td class="pair-red">Иванов Дмитрий<span class="pair-club">К8</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Косимов Самир<span class="pair-club">Зоркий</span></td>
+                        </tr>
+                        <tr>
+                            <td class="pair-num">58</td>
+                            <td class="pair-red">Чинов Пётр<span class="pair-club">Бастион</span></td>
+                            <td class="pair-vs">VS</td>
+                            <td class="pair-blue">Шнирко Максим<span class="pair-club">Левый хук</span></td>
                         </tr>
                 </tbody>
             </table>
